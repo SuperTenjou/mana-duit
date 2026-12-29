@@ -1,0 +1,5 @@
+project_id = "mana-duit"
+
+# The function checks its own CRON_SECRET, so it does not need a user login.
+[functions.remind]
+verify_jwt = false
